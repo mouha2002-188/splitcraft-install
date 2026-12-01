@@ -17,7 +17,7 @@ Ouvre l'application Claude, onglet « Code », et écris-lui cette phrase, avec 
 
 > Installe Splitcraft sur cet ordinateur en suivant https://github.com/mouha2002-188/splitcraft-install — ma clé de licence : SPLT-XXXXX-XXXXX-XXXXX-XXXXX
 
-Claude s'occupe du reste. Il te dit ce qu'il va télécharger (un fichier d'environ 1,7 Go, depuis splitcraft.app) et attend
+Claude s'occupe du reste. Il te dit ce qu'il va télécharger (un fichier d'environ 1,5 Go, depuis splitcraft.app) et attend
 ton accord avant de le faire. Aucun mot de passe n'est demandé.
 
 ## Mettre à jour
@@ -47,7 +47,7 @@ Open the Claude app, "Code" tab, and send it this sentence, with your key in pla
 
 > Install Splitcraft on this computer by following https://github.com/mouha2002-188/splitcraft-install — my licence key: SPLT-XXXXX-XXXXX-XXXXX-XXXXX
 
-Claude takes care of the rest. It tells you what it is about to download (one file of about 1.7 GB, from splitcraft.app) and
+Claude takes care of the rest. It tells you what it is about to download (one file of about 1.5 GB, from splitcraft.app) and
 waits for your agreement before doing so. No password is ever requested.
 
 ## Update

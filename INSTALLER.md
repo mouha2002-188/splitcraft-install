@@ -53,7 +53,7 @@ curl -sS -X POST "https://splitcraft.app/api/licence/telechargement" \
 Réponse si la clé est bonne :
 
 ```json
-{"ok":true,"version":"0.1.0","fichier":"Splitcraft-mac-arm64.zip","taille":1700000000,"sha256":"…","lien":"https://splitcraft.app/telecharger/…","valable_minutes":30}
+{"ok":true,"version":"0.2.0","fichier":"Splitcraft-mac-arm64.zip","taille":1500000000,"sha256":"…","lien":"https://splitcraft.app/telecharger/…","valable_minutes":30}
 ```
 
 Réponse si elle est refusée : `{"ok":false,"code":"…","raison":"…"}`. Dans ce cas, répète la raison à la personne avec tes
